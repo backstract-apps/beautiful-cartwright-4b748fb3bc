@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: beautiful-cartwright-4b748fb3bc-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: beautiful-cartwright-4b748fb3bc
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
